@@ -71,9 +71,6 @@ For each workspace that you select, a sensor will be created.
 
 ![screenshot showing step 1 of config flow](./docs/_files/cfg-flow-01.png)
 
-> **Note**
-> The icon for the integration will be the generic `icon not available` icon [this](https://github.com/home-assistant/brands/pull/5023) is merged.
-
 ![screenshot showing step 2 of config flow](./docs/_files/cfg-flow-02.png)
 
 ![screenshot showing step 3 of config flow](./docs/_files/cfg-flow-03.png)
